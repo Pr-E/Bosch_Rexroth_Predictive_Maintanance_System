@@ -256,7 +256,7 @@ Streamlit Dashboard
 
 ## Project Results
 
-- 126,585 telemetry records processed
+- 1.6M+ telemetry records processed
 - 35 engineered degradation features
 - 4 failure modes modelled
 - R² Score: 0.902
